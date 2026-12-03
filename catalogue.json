@@ -1,12 +1,12 @@
 {
   "format": 1,
   "hub": {
-    "version": "1.4.7",
-    "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/hub-1.4.7/hub-1.4.7.exe",
-    "sha256": "47298a68c0666954f6ed0fb72362534181a575b072fe80d65bb3a14040347b78",
+    "version": "1.4.8",
+    "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/hub-1.4.8/hub-1.4.8.exe",
+    "sha256": "c3b6d9e618430640c605237a4a0d0344e8e7e83fc0a3869e437bf2eb904856b4",
     "nom": "Smart Hub",
-    "taille": 21973563,
-    "date": "2026-11-26"
+    "taille": 21975583,
+    "date": "2026-12-03"
   },
   "apps": [
     {
