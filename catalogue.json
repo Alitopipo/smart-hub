@@ -200,6 +200,30 @@
       "taille": 495781112,
       "date": "2026-12-03",
       "notes": "Musiques importées bien plus fidèles et plus simples à jouer, 7 thèmes de couleurs, choix du piano branché"
+    },
+    {
+      "id": "decompilateur",
+      "nom": "Décompilateur",
+      "famille": "pc",
+      "resume": "Ton IA lit le code des jeux et des programmes",
+      "description": "Donne à Claude ou Codex un outil pour retrouver le code d'un jeu ou d'un programme (Ghidra inclus). Après l'installation, clique sur Dossier puis double-clique sur INSTALLER. Il faut Python 3.12.",
+      "icone": "icones/decompilateur.png",
+      "type": "zip",
+      "dossier": "{localappdata}\\Programs\\Decompilateur",
+      "exe": "INSTALLER.cmd",
+      "historique": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-03",
+          "notes": "Première version"
+        }
+      ],
+      "version": "1.0.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/decompilateur-1.0.0/decompilateur-1.0.0.zip",
+      "sha256": "73064fdcc7fc01f07a62dfdcd04856fffc48e6e9be2a4c77ca5392057b13c091",
+      "taille": 750067634,
+      "date": "2026-12-03",
+      "notes": "Première version"
     }
   ]
 }
