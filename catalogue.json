@@ -171,6 +171,30 @@
       "taille": 2237996,
       "date": "2026-11-25",
       "notes": "L'espace récupérable ne compte plus les fichiers que Windows empêche de supprimer : fini le « 2 Go » qui revenait après une analyse."
+    },
+    {
+      "id": "piano",
+      "nom": "Piano",
+      "resume": "Joue du piano avec ton clavier MIDI",
+      "description": "Branche ton clavier MIDI et joue tout de suite, avec le piano intégré ou tes instruments Kontakt. Enregistre tes morceaux, regarde les notes descendre vers le clavier et transforme tes musiques en version piano.",
+      "icone": "icones/piano.png",
+      "type": "installateur",
+      "dossier": "{localappdata}\\Programs\\Piano",
+      "exe": "Piano.exe",
+      "options": "/TASKS=\"bureau\"",
+      "historique": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-03",
+          "notes": "Première version : clavier MIDI, Kontakt, enregistrement, notes descendantes et import de musique"
+        }
+      ],
+      "version": "1.0.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/piano-1.0.0/piano-1.0.0.exe",
+      "sha256": "89b97536d10f73f06aa3b08132f6e332a411efa0b0f3ed62ad60613e5b5993ae",
+      "taille": 250994965,
+      "date": "2026-12-03",
+      "notes": "Première version : clavier MIDI, Kontakt, enregistrement, notes descendantes et import de musique"
     }
   ]
 }
