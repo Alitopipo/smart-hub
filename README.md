@@ -2,4 +2,4 @@
 
 La boutique de mes logiciels : MineTrad, Lanceur Sparking...
 
-Télécharge Smart Hub dans les [Releases](https://github.com/Alitopipo/smart-hub/releases), il installe et met à jour tout le reste.
+**[Télécharger Smart Hub](https://github.com/Alitopipo/smart-hub/releases/latest/download/Installer-Smart-Hub.exe)** (toujours la dernière version). Il installe et met à jour tout le reste.
