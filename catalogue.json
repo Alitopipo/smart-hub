@@ -229,6 +229,34 @@
       "taille": 750067634,
       "date": "2026-12-03",
       "notes": "Première version"
+    },
+    {
+      "id": "faille",
+      "nom": "Faille",
+      "famille": "pc",
+      "resume": "Ton coach League of Legends",
+      "description": "Conseils pendant tes parties, runes et objets envoyés au client, analyse après chaque partie, clips vidéo et exercices d'entraînement. Application indépendante, ni approuvée ni soutenue par Riot Games.",
+      "icone": "icones/faille.png",
+      "type": "installateur",
+      "dossier": "{localappdata}\\Programs\\Faille",
+      "exe": "Faille.exe",
+      "options": "/TASKS=\"bureau\"",
+      "attendre": {
+        "League of Legends.exe": "League of Legends"
+      },
+      "historique": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-03",
+          "notes": "Première version dans Smart Hub"
+        }
+      ],
+      "version": "1.0.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.0.0/faille-1.0.0.exe",
+      "sha256": "bd277c2bf4e4cbc6a3a3a2baf2849f28cebec3b57bed4d2ccf77595c300a3149",
+      "taille": 113763935,
+      "date": "2026-12-03",
+      "notes": "Première version dans Smart Hub"
     }
   ]
 }
