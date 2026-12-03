@@ -246,17 +246,22 @@
       },
       "historique": [
         {
+          "version": "1.2.0",
+          "date": "2026-12-04",
+          "notes": "Objets conseillés dès le chargement, classement des champions, alertes du jungler, analyse et clips améliorés, styles Néon et Hextech"
+        },
+        {
           "version": "1.0.0",
           "date": "2026-12-03",
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.0.0",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.0.0/faille-1.0.0.exe",
-      "sha256": "bd277c2bf4e4cbc6a3a3a2baf2849f28cebec3b57bed4d2ccf77595c300a3149",
-      "taille": 113763935,
-      "date": "2026-12-03",
-      "notes": "Première version dans Smart Hub"
+      "version": "1.2.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.2.0/faille-1.2.0.exe",
+      "sha256": "4c24aaff8dd5aa756d3bff5ba344149448391441dc842708bbdb7d35178a7421",
+      "taille": 113791064,
+      "date": "2026-12-04",
+      "notes": "Objets conseillés dès le chargement, classement des champions, alertes du jungler, analyse et clips améliorés, styles Néon et Hextech"
     }
   ]
 }
