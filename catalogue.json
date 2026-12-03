@@ -184,17 +184,22 @@
       "options": "/TASKS=\"bureau\"",
       "historique": [
         {
+          "version": "1.0.1",
+          "date": "2026-12-03",
+          "notes": "Musiques importées bien plus fidèles et plus simples à jouer, 7 thèmes de couleurs, choix du piano branché"
+        },
+        {
           "version": "1.0.0",
           "date": "2026-12-03",
           "notes": "Première version : clavier MIDI, Kontakt, enregistrement, notes descendantes et import de musique"
         }
       ],
-      "version": "1.0.0",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/piano-1.0.0/piano-1.0.0.exe",
-      "sha256": "89b97536d10f73f06aa3b08132f6e332a411efa0b0f3ed62ad60613e5b5993ae",
-      "taille": 250994965,
+      "version": "1.0.1",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/piano-1.0.1/piano-1.0.1.exe",
+      "sha256": "33b6028f793b17a8a99e347138f54dd4afea57dec0d8c757a0c18b632486ca0b",
+      "taille": 495781112,
       "date": "2026-12-03",
-      "notes": "Première version : clavier MIDI, Kontakt, enregistrement, notes descendantes et import de musique"
+      "notes": "Musiques importées bien plus fidèles et plus simples à jouer, 7 thèmes de couleurs, choix du piano branché"
     }
   ]
 }
