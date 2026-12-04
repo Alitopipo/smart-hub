@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.4.0",
+          "date": "2026-12-04",
+          "notes": "Nouvelle page Overlay : coche ce que tu veux voir par-dessus le jeu et glisse chaque élément où tu veux. La catégorie S'entraîner est retirée du menu."
+        },
+        {
           "version": "1.3.1",
           "date": "2026-12-04",
           "notes": "Guide des balises (Alt + C), primes, sbire canon, moment de rentrer, surnombre, objet défensif avancé, dégâts subis après la partie. Faille n'accepte, ne choisit et ne bannit plus rien à ta place."
@@ -261,12 +266,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.3.1",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.3.1/faille-1.3.1.exe",
-      "sha256": "a5799afa9c24c140b08136b2894c520e97ec213804039198add4d7479c5417f6",
-      "taille": 113793414,
+      "version": "1.4.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.4.0/faille-1.4.0.exe",
+      "sha256": "12e70df5bb4e8d26a4a8e1a8eb8ea0d56f02a2171834b9d59ace9c37d5624665",
+      "taille": 113794912,
       "date": "2026-12-04",
-      "notes": "Guide des balises (Alt + C), primes, sbire canon, moment de rentrer, surnombre, objet défensif avancé, dégâts subis après la partie. Faille n'accepte, ne choisit et ne bannit plus rien à ta place."
+      "notes": "Nouvelle page Overlay : coche ce que tu veux voir par-dessus le jeu et glisse chaque élément où tu veux. La catégorie S'entraîner est retirée du menu."
     }
   ]
 }
