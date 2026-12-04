@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.1",
+          "date": "2026-12-04",
+          "notes": "Spell Tracker : décompte estimé après un ping allié horodaté indiquant un sort utilisé. Première détection visuelle du R de Fizz."
+        },
+        {
           "version": "1.8.0",
           "date": "2026-12-04",
           "notes": "Taille réglable case par case dans l'overlay. Nouveau panneau Spell Tracker au-dessus de la carte : durée des sorts adverses, et compte des sorts d'invocateur que tu lances toi-même (Ctrl ou Maj + F1 à F5)."
@@ -276,12 +281,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.8.0",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.0/faille-1.8.0.exe",
-      "sha256": "e0f4dc414b7ac7b99a99b862c822636e51745701b8f0f5a42ac022af575c9c47",
-      "taille": 114282540,
+      "version": "1.8.1",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.1/faille-1.8.1.exe",
+      "sha256": "5c581991e2f2e24dffc24e0f713688b28f40fd3003e764ed0e18dbb8c591c9cc",
+      "taille": 114286089,
       "date": "2026-12-04",
-      "notes": "Taille réglable case par case dans l'overlay. Nouveau panneau Spell Tracker au-dessus de la carte : durée des sorts adverses, et compte des sorts d'invocateur que tu lances toi-même (Ctrl ou Maj + F1 à F5)."
+      "notes": "Spell Tracker : décompte estimé après un ping allié horodaté indiquant un sort utilisé. Première détection visuelle du R de Fizz."
     }
   ]
 }
