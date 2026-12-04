@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.0",
+          "date": "2026-12-04",
+          "notes": "Taille réglable case par case dans l'overlay. Nouveau panneau Spell Tracker au-dessus de la carte : durée des sorts adverses, et compte des sorts d'invocateur que tu lances toi-même (Ctrl ou Maj + F1 à F5)."
+        },
+        {
           "version": "1.7.0",
           "date": "2026-12-04",
           "notes": "Objets conseillés d'après les vrais achats des joueurs, selon ton adversaire de voie et l'équipe d'en face. Les bottes sont proposées en partie, et un objet commencé est fini avant d'en conseiller un autre."
@@ -271,12 +276,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.7.0",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.7.0/faille-1.7.0.exe",
-      "sha256": "40219443561ebe874b21869933bb26e3e13d12d657eb9127ee0aa67fdf9d1516",
-      "taille": 114276878,
+      "version": "1.8.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.0/faille-1.8.0.exe",
+      "sha256": "e0f4dc414b7ac7b99a99b862c822636e51745701b8f0f5a42ac022af575c9c47",
+      "taille": 114282540,
       "date": "2026-12-04",
-      "notes": "Objets conseillés d'après les vrais achats des joueurs, selon ton adversaire de voie et l'équipe d'en face. Les bottes sont proposées en partie, et un objet commencé est fini avant d'en conseiller un autre."
+      "notes": "Taille réglable case par case dans l'overlay. Nouveau panneau Spell Tracker au-dessus de la carte : durée des sorts adverses, et compte des sorts d'invocateur que tu lances toi-même (Ctrl ou Maj + F1 à F5)."
     }
   ]
 }
