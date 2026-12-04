@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.7.0",
+          "date": "2026-12-04",
+          "notes": "Objets conseillés d'après les vrais achats des joueurs, selon ton adversaire de voie et l'équipe d'en face. Les bottes sont proposées en partie, et un objet commencé est fini avant d'en conseiller un autre."
+        },
+        {
           "version": "1.4.0",
           "date": "2026-12-04",
           "notes": "Nouvelle page Overlay : coche ce que tu veux voir par-dessus le jeu et glisse chaque élément où tu veux. La catégorie S'entraîner est retirée du menu."
@@ -266,12 +271,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.4.0",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.4.0/faille-1.4.0.exe",
-      "sha256": "12e70df5bb4e8d26a4a8e1a8eb8ea0d56f02a2171834b9d59ace9c37d5624665",
-      "taille": 113794912,
+      "version": "1.7.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.7.0/faille-1.7.0.exe",
+      "sha256": "40219443561ebe874b21869933bb26e3e13d12d657eb9127ee0aa67fdf9d1516",
+      "taille": 114276878,
       "date": "2026-12-04",
-      "notes": "Nouvelle page Overlay : coche ce que tu veux voir par-dessus le jeu et glisse chaque élément où tu veux. La catégorie S'entraîner est retirée du menu."
+      "notes": "Objets conseillés d'après les vrais achats des joueurs, selon ton adversaire de voie et l'équipe d'en face. Les bottes sont proposées en partie, et un objet commencé est fini avant d'en conseiller un autre."
     }
   ]
 }
