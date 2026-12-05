@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.9",
+          "date": "2026-12-05",
+          "notes": "Suivi des sorts : clique sur A, Z, E, D ou F dans le panneau pour lancer le compte. Durées plus justes selon le niveau de l'adversaire."
+        },
+        {
           "version": "1.8.8",
           "date": "2026-12-05",
           "notes": "Suivi des sorts : les signaux de tes alliés sur le Flash ou l'ultime d'un adversaire lancent enfin le compte."
@@ -296,12 +301,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.8.8",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.8/faille-1.8.8.exe",
-      "sha256": "43ba3f4637f1267e48b2b01f9e07a003f96d802baf3924bcfd57e73e0248c42b",
-      "taille": 119319266,
+      "version": "1.8.9",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.9/faille-1.8.9.exe",
+      "sha256": "00e904ad59800773dc3d52b869419f0ff98f997573e7acc6a374686feccf3542",
+      "taille": 119324563,
       "date": "2026-12-05",
-      "notes": "Suivi des sorts : les signaux de tes alliés sur le Flash ou l'ultime d'un adversaire lancent enfin le compte."
+      "notes": "Suivi des sorts : clique sur A, Z, E, D ou F dans le panneau pour lancer le compte. Durées plus justes selon le niveau de l'adversaire."
     }
   ]
 }
