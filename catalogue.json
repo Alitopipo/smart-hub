@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.12",
+          "date": "2026-12-05",
+          "notes": "Alt + B en jeu : déplacer, agrandir et étirer chaque panneau."
+        },
+        {
           "version": "1.8.11",
           "date": "2026-12-05",
           "notes": "Suivi des sorts : recliquer sur un sort annule son minuteur."
@@ -311,12 +316,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.8.11",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.11/faille-1.8.11.exe",
-      "sha256": "0f8f9b3a09ae3e296fb6a2daebba0a33476b5f5cdaed9b0e999b83350fcf5c9f",
-      "taille": 119319796,
+      "version": "1.8.12",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.12/faille-1.8.12.exe",
+      "sha256": "c255faeaec7b1d1cf60787b4a6bc3fd6b512cbdebc2a47b19ebe5267284c949e",
+      "taille": 119318298,
       "date": "2026-12-05",
-      "notes": "Suivi des sorts : recliquer sur un sort annule son minuteur."
+      "notes": "Alt + B en jeu : déplacer, agrandir et étirer chaque panneau."
     }
   ]
 }
