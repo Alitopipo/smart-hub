@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.14",
+          "date": "2026-12-05",
+          "notes": "Suivi des sorts : lit les recharges annoncées par le jeu MOBA. Clic manuel toujours possible."
+        },
+        {
           "version": "1.8.13",
           "date": "2026-12-05",
           "notes": "Pose la souris sur un panneau en jeu pour le déplacer, l'étirer ou l'agrandir, sans aucune touche."
@@ -321,12 +326,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.8.13",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.13/faille-1.8.13.exe",
-      "sha256": "59bb8c9b63b742c7fa753f2c31d02351d578f4290d108b79e376c8f21ef937e9",
-      "taille": 119318056,
+      "version": "1.8.14",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.14/faille-1.8.14.exe",
+      "sha256": "6888d8e65fe98ccaa1667a0ba892106bcad6e9b1206fa30aae14d4ed7d61bf7f",
+      "taille": 119331052,
       "date": "2026-12-05",
-      "notes": "Pose la souris sur un panneau en jeu pour le déplacer, l'étirer ou l'agrandir, sans aucune touche."
+      "notes": "Suivi des sorts : lit les recharges annoncées par le jeu MOBA. Clic manuel toujours possible."
     }
   ]
 }
