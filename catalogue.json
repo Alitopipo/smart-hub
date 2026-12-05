@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.10",
+          "date": "2026-12-05",
+          "notes": "Suivi des sorts : le clic sur R lance aussi son compte."
+        },
+        {
           "version": "1.8.9",
           "date": "2026-12-05",
           "notes": "Suivi des sorts : clique sur A, Z, E, D ou F dans le panneau pour lancer le compte. Durées plus justes selon le niveau de l'adversaire."
@@ -301,12 +306,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.8.9",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.9/faille-1.8.9.exe",
-      "sha256": "00e904ad59800773dc3d52b869419f0ff98f997573e7acc6a374686feccf3542",
-      "taille": 119324563,
+      "version": "1.8.10",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.10/faille-1.8.10.exe",
+      "sha256": "e2f4b7148fbd06a3a80c7bbd30b79302b40eb0564ee5f1ba2ef221d744b7cabe",
+      "taille": 119319470,
       "date": "2026-12-05",
-      "notes": "Suivi des sorts : clique sur A, Z, E, D ou F dans le panneau pour lancer le compte. Durées plus justes selon le niveau de l'adversaire."
+      "notes": "Suivi des sorts : le clic sur R lance aussi son compte."
     }
   ]
 }
