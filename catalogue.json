@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.8",
+          "date": "2026-12-05",
+          "notes": "Suivi des sorts : les signaux de tes alliés sur le Flash ou l'ultime d'un adversaire lancent enfin le compte."
+        },
+        {
           "version": "1.8.7",
           "date": "2026-12-05",
           "notes": "Suivi des sorts corrigé et plus léger : temps des ultimes selon le niveau, sort relancé pris en compte, IA d'image retirée. Nouvelles icônes, et le panneau ne couvre plus la mini-carte."
@@ -291,12 +296,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.8.7",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.7/faille-1.8.7.exe",
-      "sha256": "fda7090706dcec517db67ac5776f074fd95a09339e8b11faf951ab277ecad9bd",
-      "taille": 119319573,
+      "version": "1.8.8",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.8/faille-1.8.8.exe",
+      "sha256": "43ba3f4637f1267e48b2b01f9e07a003f96d802baf3924bcfd57e73e0248c42b",
+      "taille": 119319266,
       "date": "2026-12-05",
-      "notes": "Suivi des sorts corrigé et plus léger : temps des ultimes selon le niveau, sort relancé pris en compte, IA d'image retirée. Nouvelles icônes, et le panneau ne couvre plus la mini-carte."
+      "notes": "Suivi des sorts : les signaux de tes alliés sur le Flash ou l'ultime d'un adversaire lancent enfin le compte."
     }
   ]
 }
