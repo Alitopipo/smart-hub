@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.2",
+          "date": "2026-12-05",
+          "notes": "Suivi des sorts, portraits des champions, icônes locales et comptes D/F."
+        },
+        {
           "version": "1.8.1",
           "date": "2026-12-04",
           "notes": "Spell Tracker : décompte estimé après un ping allié horodaté indiquant un sort utilisé. Première détection visuelle du R de Fizz."
@@ -281,12 +286,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.8.1",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.1/faille-1.8.1.exe",
-      "sha256": "5c581991e2f2e24dffc24e0f713688b28f40fd3003e764ed0e18dbb8c591c9cc",
-      "taille": 114286089,
-      "date": "2026-12-04",
-      "notes": "Spell Tracker : décompte estimé après un ping allié horodaté indiquant un sort utilisé. Première détection visuelle du R de Fizz."
+      "version": "1.8.2",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.2/faille-1.8.2.exe",
+      "sha256": "8069e2324664378bc1953d385a1b85a851d061ab6eaf28d58377f175e7274277",
+      "taille": 119321340,
+      "date": "2026-12-05",
+      "notes": "Suivi des sorts, portraits des champions, icônes locales et comptes D/F."
     }
   ]
 }
