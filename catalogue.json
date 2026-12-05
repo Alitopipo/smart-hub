@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.11",
+          "date": "2026-12-05",
+          "notes": "Suivi des sorts : recliquer sur un sort annule son minuteur."
+        },
+        {
           "version": "1.8.10",
           "date": "2026-12-05",
           "notes": "Suivi des sorts : le clic sur R lance aussi son compte."
@@ -306,12 +311,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.8.10",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.10/faille-1.8.10.exe",
-      "sha256": "e2f4b7148fbd06a3a80c7bbd30b79302b40eb0564ee5f1ba2ef221d744b7cabe",
-      "taille": 119319470,
+      "version": "1.8.11",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.11/faille-1.8.11.exe",
+      "sha256": "0f8f9b3a09ae3e296fb6a2daebba0a33476b5f5cdaed9b0e999b83350fcf5c9f",
+      "taille": 119319796,
       "date": "2026-12-05",
-      "notes": "Suivi des sorts : le clic sur R lance aussi son compte."
+      "notes": "Suivi des sorts : recliquer sur un sort annule son minuteur."
     }
   ]
 }
