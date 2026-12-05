@@ -246,6 +246,11 @@
       },
       "historique": [
         {
+          "version": "1.8.7",
+          "date": "2026-12-05",
+          "notes": "Suivi des sorts corrigé et plus léger : temps des ultimes selon le niveau, sort relancé pris en compte, IA d'image retirée. Nouvelles icônes, et le panneau ne couvre plus la mini-carte."
+        },
+        {
           "version": "1.8.2",
           "date": "2026-12-05",
           "notes": "Suivi des sorts, portraits des champions, icônes locales et comptes D/F."
@@ -286,12 +291,12 @@
           "notes": "Première version dans Smart Hub"
         }
       ],
-      "version": "1.8.2",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.2/faille-1.8.2.exe",
-      "sha256": "8069e2324664378bc1953d385a1b85a851d061ab6eaf28d58377f175e7274277",
-      "taille": 119321340,
+      "version": "1.8.7",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/faille-1.8.7/faille-1.8.7.exe",
+      "sha256": "fda7090706dcec517db67ac5776f074fd95a09339e8b11faf951ab277ecad9bd",
+      "taille": 119319573,
       "date": "2026-12-05",
-      "notes": "Suivi des sorts, portraits des champions, icônes locales et comptes D/F."
+      "notes": "Suivi des sorts corrigé et plus léger : temps des ultimes selon le niveau, sort relancé pris en compte, IA d'image retirée. Nouvelles icônes, et le panneau ne couvre plus la mini-carte."
     }
   ]
 }
