@@ -355,6 +355,11 @@
       "exe": "VocalForge AI.exe",
       "historique": [
         {
+          "version": "1.0.2",
+          "date": "2026-12-07",
+          "notes": "Son de qualité studio : de-esser sans zozotement, égaliseur qui compare la voix à une référence, compression plus naturelle, réverbération dense sans son métallique, échos du delay filtrés, réduction de bruit sans gazouillis, correction de justesse qui garde les aigus, limiteur sans distorsion ni pompage. Interface inchangée."
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-07",
           "notes": "Mixe avec le studio de Piano : modes Voix, Voix + instru, Toutes les pistes ; peut se poser sur le Master ; bouton Écouter pour entendre le résultat avant d'appliquer ; aucun réglage quand on le pose."
@@ -365,12 +370,12 @@
           "notes": "Première version : analyse de la voix, 11 modules réglés automatiquement, 20 styles, 11 langues, préréglages."
         }
       ],
-      "version": "1.0.1",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/vocalforge-ai-1.0.1/vocalforge-ai-1.0.1.exe",
-      "sha256": "5a64a642d4eefb2c6188717401874cc9205775117fcfd311b2db343e7fb70ab3",
-      "taille": 9760093,
+      "version": "1.0.2",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/vocalforge-ai-1.0.2/vocalforge-ai-1.0.2.exe",
+      "sha256": "100e2817c05b488b69139951c0378945bd64a8d11f7fa56dd282ab70bc1fe8f5",
+      "taille": 9803816,
       "date": "2026-12-07",
-      "notes": "Mixe avec le studio de Piano : modes Voix, Voix + instru, Toutes les pistes ; peut se poser sur le Master ; bouton Écouter pour entendre le résultat avant d'appliquer ; aucun réglage quand on le pose."
+      "notes": "Son de qualité studio : de-esser sans zozotement, égaliseur qui compare la voix à une référence, compression plus naturelle, réverbération dense sans son métallique, échos du delay filtrés, réduction de bruit sans gazouillis, correction de justesse qui garde les aigus, limiteur sans distorsion ni pompage. Interface inchangée."
     }
   ]
 }
