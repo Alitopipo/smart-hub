@@ -184,6 +184,11 @@
       "options": "/TASKS=\"bureau\"",
       "historique": [
         {
+          "version": "1.0.4",
+          "date": "2026-12-07",
+          "notes": "Studio : piste Master pour les plugins, annuler / rétablir partout (Ctrl+Z, Ctrl+Y, flèches), liaison avec VocalForge AI (le plugin écoute et mixe toutes les pistes, écoute avant d'appliquer), Nettoyer découpe la voix, S coupe à la barre, croix pour retirer un plugin."
+        },
+        {
           "version": "1.0.3",
           "date": "2026-12-07",
           "notes": "Grille pour modifier les notes, retouche directe des notes qui tombent, quadrillage, tempo exact, Recadrer, copier-coller, import plus rapide (carte graphique si presente), morceaux toujours dans Musique\\APP Piano"
@@ -204,12 +209,12 @@
           "notes": "Première version : clavier MIDI, Kontakt, enregistrement, notes descendantes et import de musique"
         }
       ],
-      "version": "1.0.3",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/piano-1.0.3/piano-1.0.3.exe",
-      "sha256": "48450fbde64456d89e494996288dc65c317b69f828b10e25b2cd7d43bc2d9b22",
-      "taille": 495798779,
+      "version": "1.0.4",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/piano-1.0.4/piano-1.0.4.exe",
+      "sha256": "5a4ce8438bd561217f1402156e690692816179697f0df356e578eb161330667a",
+      "taille": 496317630,
       "date": "2026-12-07",
-      "notes": "Grille pour modifier les notes, retouche directe des notes qui tombent, quadrillage, tempo exact, Recadrer, copier-coller, import plus rapide (carte graphique si presente), morceaux toujours dans Musique\\APP Piano"
+      "notes": "Studio : piste Master pour les plugins, annuler / rétablir partout (Ctrl+Z, Ctrl+Y, flèches), liaison avec VocalForge AI (le plugin écoute et mixe toutes les pistes, écoute avant d'appliquer), Nettoyer découpe la voix, S coupe à la barre, croix pour retirer un plugin."
     },
     {
       "id": "decompilateur",
