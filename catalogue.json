@@ -355,17 +355,22 @@
       "exe": "VocalForge AI.exe",
       "historique": [
         {
+          "version": "1.0.1",
+          "date": "2026-12-07",
+          "notes": "Mixe avec le studio de Piano : modes Voix, Voix + instru, Toutes les pistes ; peut se poser sur le Master ; bouton Écouter pour entendre le résultat avant d'appliquer ; aucun réglage quand on le pose."
+        },
+        {
           "version": "1.0.0",
           "date": "2026-12-07",
           "notes": "Première version : analyse de la voix, 11 modules réglés automatiquement, 20 styles, 11 langues, préréglages."
         }
       ],
-      "version": "1.0.0",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/vocalforge-ai-1.0.0/vocalforge-ai-1.0.0.exe",
-      "sha256": "dff9d6adf6400a32172f4af3eb2c5a210e785af1e945c36e2ac288e663e308cd",
-      "taille": 9544325,
+      "version": "1.0.1",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/vocalforge-ai-1.0.1/vocalforge-ai-1.0.1.exe",
+      "sha256": "5a64a642d4eefb2c6188717401874cc9205775117fcfd311b2db343e7fb70ab3",
+      "taille": 9760093,
       "date": "2026-12-07",
-      "notes": "Première version : analyse de la voix, 11 modules réglés automatiquement, 20 styles, 11 langues, préréglages."
+      "notes": "Mixe avec le studio de Piano : modes Voix, Voix + instru, Toutes les pistes ; peut se poser sur le Master ; bouton Écouter pour entendre le résultat avant d'appliquer ; aucun réglage quand on le pose."
     }
   ]
 }
