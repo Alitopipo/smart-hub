@@ -337,6 +337,30 @@
       "taille": 119331052,
       "date": "2026-12-05",
       "notes": "Suivi des sorts : lit les recharges annoncées par le jeu MOBA. Clic manuel toujours possible."
+    },
+    {
+      "id": "vocalforge-ai",
+      "nom": "VocalForge AI",
+      "famille": "pc",
+      "resume": "Mixage vocal assisté, en plugin VST3",
+      "description": "Plugin VST3 pour FL Studio et les autres logiciels de musique : il écoute ta voix, la mesure et règle tout seul égaliseur, compresseur, de-esser, justesse, bruit, souffle, réverbération, écho, doublage et master, selon 20 styles. Tout se fait sur ton PC. Windows demandera une autorisation, car le plugin va dans le dossier des VST3.",
+      "icone": "icones/vocalforge-ai.png",
+      "type": "installateur",
+      "dossier": "{localappdata}\\Programs\\VocalForge AI",
+      "exe": "VocalForge AI.exe",
+      "historique": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-07",
+          "notes": "Première version : analyse de la voix, 11 modules réglés automatiquement, 20 styles, 11 langues, préréglages."
+        }
+      ],
+      "version": "1.0.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/vocalforge-ai-1.0.0/vocalforge-ai-1.0.0.exe",
+      "sha256": "dff9d6adf6400a32172f4af3eb2c5a210e785af1e945c36e2ac288e663e308cd",
+      "taille": 9544325,
+      "date": "2026-12-07",
+      "notes": "Première version : analyse de la voix, 11 modules réglés automatiquement, 20 styles, 11 langues, préréglages."
     }
   ]
 }
