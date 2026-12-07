@@ -184,6 +184,11 @@
       "options": "/TASKS=\"bureau\"",
       "historique": [
         {
+          "version": "1.0.3",
+          "date": "2026-12-07",
+          "notes": "Grille pour modifier les notes, retouche directe des notes qui tombent, quadrillage, tempo exact, Recadrer, copier-coller, import plus rapide (carte graphique si presente), morceaux toujours dans Musique\\APP Piano"
+        },
+        {
           "version": "1.0.2",
           "date": "2026-12-03",
           "notes": "Nouveau décor : ciel, nuages et lumières animées, 8 thèmes dont Glace. On ne voit plus le bureau à travers la fenêtre."
@@ -199,12 +204,12 @@
           "notes": "Première version : clavier MIDI, Kontakt, enregistrement, notes descendantes et import de musique"
         }
       ],
-      "version": "1.0.2",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/piano-1.0.2/piano-1.0.2.exe",
-      "sha256": "d98f8be1abacd170e2d9a68eaf352e1184041ff7df604c082465641a575e2b22",
-      "taille": 495802061,
-      "date": "2026-12-03",
-      "notes": "Nouveau décor : ciel, nuages et lumières animées, 8 thèmes dont Glace. On ne voit plus le bureau à travers la fenêtre."
+      "version": "1.0.3",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/piano-1.0.3/piano-1.0.3.exe",
+      "sha256": "48450fbde64456d89e494996288dc65c317b69f828b10e25b2cd7d43bc2d9b22",
+      "taille": 495798779,
+      "date": "2026-12-07",
+      "notes": "Grille pour modifier les notes, retouche directe des notes qui tombent, quadrillage, tempo exact, Recadrer, copier-coller, import plus rapide (carte graphique si presente), morceaux toujours dans Musique\\APP Piano"
     },
     {
       "id": "decompilateur",
