@@ -355,6 +355,11 @@
       "exe": "VocalForge AI.exe",
       "historique": [
         {
+          "version": "1.0.6",
+          "date": "2026-12-08",
+          "notes": "Nouvel assistant : Analyser la piste reconnaît voix seule, instru ou voix + instru ; Mixer une instrumentale (complète ou piste par piste) ; question sur le Master ; barre de lecture ; Appliquer garde tes retouches faites pendant l'écoute."
+        },
+        {
           "version": "1.0.2",
           "date": "2026-12-07",
           "notes": "Son de qualité studio : de-esser sans zozotement, égaliseur qui compare la voix à une référence, compression plus naturelle, réverbération dense sans son métallique, échos du delay filtrés, réduction de bruit sans gazouillis, correction de justesse qui garde les aigus, limiteur sans distorsion ni pompage. Interface inchangée."
@@ -370,12 +375,12 @@
           "notes": "Première version : analyse de la voix, 11 modules réglés automatiquement, 20 styles, 11 langues, préréglages."
         }
       ],
-      "version": "1.0.2",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/vocalforge-ai-1.0.2/vocalforge-ai-1.0.2.exe",
-      "sha256": "100e2817c05b488b69139951c0378945bd64a8d11f7fa56dd282ab70bc1fe8f5",
-      "taille": 9803816,
-      "date": "2026-12-07",
-      "notes": "Son de qualité studio : de-esser sans zozotement, égaliseur qui compare la voix à une référence, compression plus naturelle, réverbération dense sans son métallique, échos du delay filtrés, réduction de bruit sans gazouillis, correction de justesse qui garde les aigus, limiteur sans distorsion ni pompage. Interface inchangée."
+      "version": "1.0.6",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/vocalforge-ai-1.0.6/vocalforge-ai-1.0.6.exe",
+      "sha256": "284a948558de109ed0f8499f3696f2377e9bb32f3baca90ec97d464ce253c022",
+      "taille": 10051459,
+      "date": "2026-12-08",
+      "notes": "Nouvel assistant : Analyser la piste reconnaît voix seule, instru ou voix + instru ; Mixer une instrumentale (complète ou piste par piste) ; question sur le Master ; barre de lecture ; Appliquer garde tes retouches faites pendant l'écoute."
     }
   ]
 }
