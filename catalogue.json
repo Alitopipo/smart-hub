@@ -184,6 +184,11 @@
       "options": "/TASKS=\"bureau\"",
       "historique": [
         {
+          "version": "1.0.5",
+          "date": "2026-12-08",
+          "notes": "Studio : projets, plusieurs pistes, tous formats, pad, export MP3/WAV/FLAC/M4A, éditeur du son façon BandLab, fondus, coupes à la barre ; mode S'entraîner ; fond d'écran au choix ; barre de lecture pilotable depuis VocalForge."
+        },
+        {
           "version": "1.0.4",
           "date": "2026-12-07",
           "notes": "Studio : piste Master pour les plugins, annuler / rétablir partout (Ctrl+Z, Ctrl+Y, flèches), liaison avec VocalForge AI (le plugin écoute et mixe toutes les pistes, écoute avant d'appliquer), Nettoyer découpe la voix, S coupe à la barre, croix pour retirer un plugin."
@@ -209,12 +214,12 @@
           "notes": "Première version : clavier MIDI, Kontakt, enregistrement, notes descendantes et import de musique"
         }
       ],
-      "version": "1.0.4",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/piano-1.0.4/piano-1.0.4.exe",
-      "sha256": "5a4ce8438bd561217f1402156e690692816179697f0df356e578eb161330667a",
-      "taille": 496317630,
-      "date": "2026-12-07",
-      "notes": "Studio : piste Master pour les plugins, annuler / rétablir partout (Ctrl+Z, Ctrl+Y, flèches), liaison avec VocalForge AI (le plugin écoute et mixe toutes les pistes, écoute avant d'appliquer), Nettoyer découpe la voix, S coupe à la barre, croix pour retirer un plugin."
+      "version": "1.0.5",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/piano-1.0.5/piano-1.0.5.exe",
+      "sha256": "bee7262a8f8650ee4b6c035dfa4593910046b3ed5216027b7b06184e7f6c58e7",
+      "taille": 496240128,
+      "date": "2026-12-08",
+      "notes": "Studio : projets, plusieurs pistes, tous formats, pad, export MP3/WAV/FLAC/M4A, éditeur du son façon BandLab, fondus, coupes à la barre ; mode S'entraîner ; fond d'écran au choix ; barre de lecture pilotable depuis VocalForge."
     },
     {
       "id": "decompilateur",
