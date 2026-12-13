@@ -391,6 +391,31 @@
       "taille": 32957230,
       "date": "2026-12-09",
       "notes": "Plus de détection automatique : tu choisis le contenu (voix seule, instru, voix + instru) et le rôle de la voix (lead, double, fin de phrase, back, ambiance). Nouveau : 12 plugins séparés (VocalForge EQ, Comp, De-Esser…), chacun avec un bouton Auto qui ne règle que lui."
+    },
+    {
+      "id": "torrent",
+      "nom": "Torrent",
+      "famille": "pc",
+      "resume": "Télécharge tes torrents",
+      "description": "Ouvre un fichier .torrent ou un lien magnet et télécharge son contenu : progression, vitesse, temps restant, pause et reprise. Tu choisis le dossier à chaque téléchargement. Télécharge seulement des contenus légaux.",
+      "icone": "icones/torrent.png",
+      "type": "installateur",
+      "dossier": "{localappdata}\\Programs\\Torrent",
+      "exe": "Torrent.exe",
+      "options": "/TASKS=\"bureau\"",
+      "version": "1.0.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/torrent-1.0.0/torrent-1.0.0.exe",
+      "sha256": "1322cb3f56746b626330f47cad6621a9858ed6d10ed864c8b51ff368223f6009",
+      "taille": 13054967,
+      "date": "2026-12-13",
+      "historique": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-13",
+          "notes": "Première version"
+        }
+      ],
+      "notes": "Première version"
     }
   ]
 }
