@@ -416,6 +416,31 @@
         }
       ],
       "notes": "Première version"
+    },
+    {
+      "id": "ecran-distant",
+      "nom": "Écran Distant",
+      "famille": "pc",
+      "resume": "Ton portable devient un écran de ton PC",
+      "description": "Affiche l'écran d'un PC sur un autre, avec le son, la souris et le clavier, ou s'en sert comme deuxième écran. Sur le PC à montrer, ouvre « Partager l'écran de ce PC » dans le menu Démarrer et mets un mot de passe.",
+      "icone": "icones/ecran-distant.png",
+      "type": "installateur",
+      "dossier": "{localappdata}\\Programs\\EcranDistant",
+      "exe": "EcranDistant_Viewer.exe",
+      "options": "/TASKS=\"bureau\"",
+      "version": "1.0.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/ecran-distant-1.0.0/ecran-distant-1.0.0.exe",
+      "sha256": "6bbb1c40c70f1832ad117138e110a109e1566018e5c20d0d164448e5a678c2cb",
+      "taille": 181936917,
+      "date": "2026-12-17",
+      "historique": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-17",
+          "notes": "Première version dans Smart Hub. Pendant le partage en Wi-Fi, la recherche de réseaux est mise en pause : elle pouvait bloquer l'image toutes les quelques secondes."
+        }
+      ],
+      "notes": "Première version dans Smart Hub. Pendant le partage en Wi-Fi, la recherche de réseaux est mise en pause : elle pouvait bloquer l'image toutes les quelques secondes."
     }
   ]
 }
