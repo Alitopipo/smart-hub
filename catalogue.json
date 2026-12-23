@@ -441,6 +441,31 @@
         }
       ],
       "notes": "Première version dans Smart Hub. Pendant le partage en Wi-Fi, la recherche de réseaux est mise en pause : elle pouvait bloquer l'image toutes les quelques secondes."
+    },
+    {
+      "id": "convertisseur-xfbin",
+      "nom": "Convertisseur XFBIN",
+      "famille": "pc",
+      "resume": "Transforme des .xfbin en .fbx pour Unreal",
+      "description": "Glisse des fichiers .xfbin ou .data : il en sort des animations .fbx prêtes pour Unreal Engine 5, nommées par action (course, saut, parade…) et calées sur un mannequin fourni, avec un catalogue en images, les modèles 3D et les textures. Il faut Blender 5 (gratuit). Aucun fichier de jeu n'est fourni ; logiciel non officiel.",
+      "icone": "icones/convertisseur-xfbin.png",
+      "type": "installateur",
+      "dossier": "{localappdata}\\Programs\\ConvertisseurXFBIN",
+      "exe": "ConvertisseurXFBIN.exe",
+      "options": "/TASKS=\"bureau\"",
+      "historique": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-23",
+          "notes": "Première version"
+        }
+      ],
+      "version": "1.0.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/convertisseur-xfbin-1.0.0/convertisseur-xfbin-1.0.0.exe",
+      "sha256": "6c2171f4c295341cb8177b62e87c6f101b69cc1c6a3ac32ec96c0ce9bce28948",
+      "taille": 9970169,
+      "date": "2026-12-23",
+      "notes": "Première version"
     }
   ]
 }
