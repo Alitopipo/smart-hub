@@ -478,12 +478,17 @@
       "dossier": "{localappdata}\\Programs\\Animations3D",
       "exe": "Animations 3D.exe",
       "options": "/TASKS=\"bureau\"",
-      "version": "1.0.2",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/animations-3d-1.0.2/animations-3d-1.0.2.exe",
-      "sha256": "c76e269ff101af089be53e48ea48c55f47eb66e04a2ee72762dc372d84d056f2",
-      "taille": 53830869,
+      "version": "1.0.3",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/animations-3d-1.0.3/animations-3d-1.0.3.exe",
+      "sha256": "b83839a60e9516df618b109027d3d59f3281154df3ed500262cda3828e46a20d",
+      "taille": 53833079,
       "date": "2026-12-28",
       "historique": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-28",
+          "notes": "Renommer change maintenant le vrai nom : modèle, animations, sons et catégories. L'ancien nom n'est plus gardé dans le .glb. Nouveau choix « Renommer » dans le menu des modèles."
+        },
         {
           "version": "1.0.2",
           "date": "2026-12-28",
@@ -500,7 +505,7 @@
           "notes": "Première version"
         }
       ],
-      "notes": "Animations des persos de League of Legends, avec leurs sons, si le jeu est installé. Crayon pour renommer aussi les grandes catégories de sons et d'animations."
+      "notes": "Renommer change maintenant le vrai nom : modèle, animations, sons et catégories. L'ancien nom n'est plus gardé dans le .glb. Nouveau choix « Renommer » dans le menu des modèles."
     }
   ]
 }
