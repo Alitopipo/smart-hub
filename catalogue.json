@@ -466,6 +466,31 @@
       "taille": 9970169,
       "date": "2026-12-23",
       "notes": "Première version"
+    },
+    {
+      "id": "animations-3d",
+      "nom": "Animations 3D",
+      "famille": "pc",
+      "resume": "Regarde et modifie tes modèles 3D",
+      "description": "Ouvre tes modèles .glb, .fbx et .blend : animations, sons, squelette et images. Change le squelette, ajoute des animations, des postures et des sons, puis enregistre ton modèle en .glb. Il faut Blender 5 (gratuit) pour les fichiers .blend. Aucun fichier de jeu n'est fourni ; logiciel non officiel.",
+      "icone": "icones/animations-3d.png",
+      "type": "installateur",
+      "dossier": "{localappdata}\\Programs\\Animations3D",
+      "exe": "Animations 3D.exe",
+      "options": "/TASKS=\"bureau\"",
+      "version": "1.0.0",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/animations-3d-1.0.0/animations-3d-1.0.0.exe",
+      "sha256": "4f25bf0c55887e8f909d00a0f1c8b748fb1151ff539912663dd3a4f5aefd1af1",
+      "taille": 53823134,
+      "date": "2026-12-28",
+      "historique": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28",
+          "notes": "Première version"
+        }
+      ],
+      "notes": "Première version"
     }
   ]
 }
