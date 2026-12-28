@@ -478,12 +478,17 @@
       "dossier": "{localappdata}\\Programs\\Animations3D",
       "exe": "Animations 3D.exe",
       "options": "/TASKS=\"bureau\"",
-      "version": "1.0.3",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/animations-3d-1.0.3/animations-3d-1.0.3.exe",
-      "sha256": "b83839a60e9516df618b109027d3d59f3281154df3ed500262cda3828e46a20d",
-      "taille": 53833079,
+      "version": "1.0.4",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/animations-3d-1.0.4/animations-3d-1.0.4.exe",
+      "sha256": "b9b49a99c52f020760ffa08068ad1b890f3534c979f69771eb7df961101b7cff",
+      "taille": 53845519,
       "date": "2026-12-28",
       "historique": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-28",
+          "notes": "Noms simples et réguliers d'un clic pour les animations et les sons. Chaque son rejoint tout seul son animation, avec ou sans les voix. Suppression de plusieurs animations ou sons à la fois. Affichage corrigé pour les modèles transparents et les squelettes en plusieurs morceaux."
+        },
         {
           "version": "1.0.3",
           "date": "2026-12-28",
@@ -505,7 +510,7 @@
           "notes": "Première version"
         }
       ],
-      "notes": "Renommer change maintenant le vrai nom : modèle, animations, sons et catégories. L'ancien nom n'est plus gardé dans le .glb. Nouveau choix « Renommer » dans le menu des modèles."
+      "notes": "Noms simples et réguliers d'un clic pour les animations et les sons. Chaque son rejoint tout seul son animation, avec ou sans les voix. Suppression de plusieurs animations ou sons à la fois. Affichage corrigé pour les modèles transparents et les squelettes en plusieurs morceaux."
     }
   ]
 }
