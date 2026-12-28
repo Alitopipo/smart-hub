@@ -478,12 +478,17 @@
       "dossier": "{localappdata}\\Programs\\Animations3D",
       "exe": "Animations 3D.exe",
       "options": "/TASKS=\"bureau\"",
-      "version": "1.0.1",
-      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/animations-3d-1.0.1/animations-3d-1.0.1.exe",
-      "sha256": "73b73597b42de9bd23d61fd07a0c779332b486464b21c3d0fbd6f4881b1b37eb",
-      "taille": 53812095,
+      "version": "1.0.2",
+      "fichier": "https://github.com/Alitopipo/smart-hub/releases/download/animations-3d-1.0.2/animations-3d-1.0.2.exe",
+      "sha256": "c76e269ff101af089be53e48ea48c55f47eb66e04a2ee72762dc372d84d056f2",
+      "taille": 53830869,
       "date": "2026-12-28",
       "historique": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-28",
+          "notes": "Animations des persos de League of Legends, avec leurs sons, si le jeu est installé. Crayon pour renommer aussi les grandes catégories de sons et d'animations."
+        },
         {
           "version": "1.0.1",
           "date": "2026-12-28",
@@ -495,7 +500,7 @@
           "notes": "Première version"
         }
       ],
-      "notes": "Jeux verrouillés (Sparking Zero…) : le logiciel demande la clé et le fichier de correspondance, déjà rempli pour le reste. Ensuite, tous les persos et animations s'affichent. Noms des jeux plus clairs."
+      "notes": "Animations des persos de League of Legends, avec leurs sons, si le jeu est installé. Crayon pour renommer aussi les grandes catégories de sons et d'animations."
     }
   ]
 }
